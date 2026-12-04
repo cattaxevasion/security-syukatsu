@@ -6,35 +6,86 @@ METHOD:PUBLISH
 X-WR-CALNAME:セキュリティ職28卒 締切
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:kobe-digital-labo-1-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:【締切】神戸デジタル・ラボ｜会社説明会 第2回
- （オンライン）
-DESCRIPTION:開催12/3 14:00、定員15名。申込締切の記載なし\n
- 募集ページ: https://www.kdl.co.jp/recruit/fresh/\n※日程は変わ
- ることがあります。応募前に必ず公式サイト・マイペ
- ージで確認してください。\nセキュリティ職 28卒 募集
- レーダー: https://cattaxevasion.github.io/security-syukatsu/
-URL:https://www.kdl.co.jp/recruit/fresh/
+UID:deloitte-tohmatsu-cyber-3-dl@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:【締切】デロイト トーマツ サイバー｜職種別オ
+ ンライン会社説明会(コンサル/アナリスト/R&D)
+DESCRIPTION:外資就活の掲載期日。開催12/10・12/11・12/14\n募
+ 集ページ: https://gaishishukatsu.com/recruiting_info/view/15420\n※
+ 日程は変わることがあります。応募前に必ず公式サイ
+ ト・マイページで確認してください。\nセキュリティ職
+  28卒 募集レーダー: https://cattaxevasion.github.io/security-syukat
+ su/
+URL:https://gaishishukatsu.com/recruiting_info/view/15420
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【締切】神戸デジタル・ラボ｜会社説明会 第2
- 回（オンライン）
+DESCRIPTION:【締切】デロイト トーマツ サイバー｜職種別
+ オンライン会社説明会(コンサル/アナリスト/R&D)
 TRIGGER:-P2DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:【締切】神戸デジタル・ラボ｜会社説明会 第2
- 回（オンライン）
+DESCRIPTION:【締切】デロイト トーマツ サイバー｜職種別
+ オンライン会社説明会(コンサル/アナリスト/R&D)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nri-1-dl@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:【締切】野村総合研究所｜総合職 セキュリティス
+ ペシャリスト
+DESCRIPTION:第1次エントリー期間。締切は最終日正午\n募集
+ ページ: https://working.nri.co.jp/recruit/2028/contents/recruiting/proc
+ ess.html\n※日程は変わることがあります。応募前に必ず
+ 公式サイト・マイページで確認してください。\nセキュ
+ リティ職 28卒 募集レーダー: https://cattaxevasion.github.io/sec
+ urity-syukatsu/
+URL:https://working.nri.co.jp/recruit/2028/contents/recruiting/process.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】野村総合研究所｜総合職 セキュリテ
+ ィスペシャリスト
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】野村総合研究所｜総合職 セキュリテ
+ ィスペシャリスト
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nri-1-op@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:【受付開始】野村総合研究所｜総合職 セキュリテ
+ ィスペシャリスト
+DESCRIPTION:第1次エントリー期間。締切は最終日正午\n募集
+ ページ: https://working.nri.co.jp/recruit/2028/contents/recruiting/proc
+ ess.html\n※日程は変わることがあります。応募前に必ず
+ 公式サイト・マイページで確認してください。\nセキュ
+ リティ職 28卒 募集レーダー: https://cattaxevasion.github.io/sec
+ urity-syukatsu/
+URL:https://working.nri.co.jp/recruit/2028/contents/recruiting/process.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【受付開始】野村総合研究所｜総合職 セキュ
+ リティスペシャリスト
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mbsd-0-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:【締切】三井物産セキュアディレクション｜28卒
@@ -65,7 +116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mbsd-1-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:【締切】三井物産セキュアディレクション｜28卒
@@ -92,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mbsd-1-op@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:【受付開始】三井物産セキュアディレクション｜2
@@ -113,7 +164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mbsd-2-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:【締切】三井物産セキュアディレクション｜28卒
@@ -140,7 +191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mbsd-2-op@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:【受付開始】三井物産セキュアディレクション｜2
@@ -160,38 +211,8 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mbsd-3-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:【締切】三井物産セキュアディレクション｜セキ
- ュリティコンサルタント冬季仕事体験(1day・本選考直結
- )
-DESCRIPTION:必着。開催は2027/1/25\n募集ページ: https://public.n-
- ats.hrmos.co/hr-mbsd/pages/2303347379458498560\n※日程は変わるこ
- とがあります。応募前に必ず公式サイト・マイページ
- で確認してください。\nセキュリティ職 28卒 募集レー
- ダー: https://cattaxevasion.github.io/security-syukatsu/
-URL:https://public.n-ats.hrmos.co/hr-mbsd/pages/2303347379458498560
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【締切】三井物産セキュアディレクション｜セ
- キュリティコンサルタント冬季仕事体験(1day・本選考直
- 結)
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【締切】三井物産セキュアディレクション｜セ
- キュリティコンサルタント冬季仕事体験(1day・本選考直
- 結)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:secuavail-0-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:【締切】セキュアヴェイル｜新卒採用 会社説明会
@@ -222,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:secuavail-1-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:【締切】セキュアヴェイル｜新卒採用 会社説明会
@@ -253,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:secuavail-2-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:【締切】セキュアヴェイル｜新卒採用 会社説明会
@@ -285,7 +306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:secuavail-3-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:【締切】セキュアヴェイル｜新卒採用 会社説明会
@@ -315,8 +336,72 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ubsecure-1-dl@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:【締切】ユービーセキュア｜【1月限定】Vexによる
+ セキュリティ診断業務を覗くオープン・カンパニー(1/21
+ (木)オンライン)
+DESCRIPTION:1/21(木)14:00〜16:00WEB開催。予約締切日は非掲載(
+ マイナビ2028で予約)\n募集ページ: https://job.mynavi.jp/28/pc/c
+ orpinfo/displaySeminar/index?optNo=pGEWdC&corpId=203995\n※日程は変
+ わることがあります。応募前に必ず公式サイト・マイ
+ ページで確認してください。\nセキュリティ職 28卒 募
+ 集レーダー: https://cattaxevasion.github.io/security-syukatsu/
+URL:https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?optNo=pGEWdC&
+ corpId=203995
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】ユービーセキュア｜【1月限定】Vexに
+ よるセキュリティ診断業務を覗くオープン・カンパニ
+ ー(1/21(木)オンライン)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】ユービーセキュア｜【1月限定】Vexに
+ よるセキュリティ診断業務を覗くオープン・カンパニ
+ ー(1/21(木)オンライン)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ubsecure-2-dl@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:【締切】ユービーセキュア｜【1月限定】Vexによる
+ セキュリティ診断業務を覗くオープン・カンパニー(1/27
+ (水)オンライン)
+DESCRIPTION:1/27(水)13:00〜15:00WEB開催。予約締切日は非掲載(
+ マイナビ2028で予約)\n募集ページ: https://job.mynavi.jp/28/pc/c
+ orpinfo/displaySeminar/index?optNo=pGEWdC&corpId=203995\n※日程は変
+ わることがあります。応募前に必ず公式サイト・マイ
+ ページで確認してください。\nセキュリティ職 28卒 募
+ 集レーダー: https://cattaxevasion.github.io/security-syukatsu/
+URL:https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?optNo=pGEWdC&
+ corpId=203995
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】ユービーセキュア｜【1月限定】Vexに
+ よるセキュリティ診断業務を覗くオープン・カンパニ
+ ー(1/27(水)オンライン)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】ユービーセキュア｜【1月限定】Vexに
+ よるセキュリティ診断業務を覗くオープン・カンパニ
+ ー(1/27(水)オンライン)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:canon-its-1-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:【締切】キヤノンITソリューションズ｜セキュリ
@@ -344,63 +429,8 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hitachi-0-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:【締切】日立製作所｜2WEEKS職場体験インターン B
- コース 2期(募集職種にセキュリティ・社内ITセキュリテ
- ィ)
-DESCRIPTION:2期は11/24〜12/3受付(Bコースのみ)。1期は終了\n
- 募集ページ: https://www.hitachi.co.jp/recruit/internship/2week/\n※
- 日程は変わることがあります。応募前に必ず公式サイ
- ト・マイページで確認してください。\nセキュリティ職
-  28卒 募集レーダー: https://cattaxevasion.github.io/security-syukat
- su/
-URL:https://www.hitachi.co.jp/recruit/internship/2week/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【締切】日立製作所｜2WEEKS職場体験インターン
-  Bコース 2期(募集職種にセキュリティ・社内ITセキュリ
- ティ)
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【締切】日立製作所｜2WEEKS職場体験インターン
-  Bコース 2期(募集職種にセキュリティ・社内ITセキュリ
- ティ)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hitachi-0-op@security-syukatsu
-DTSTAMP:20261123T172136Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:【受付開始】日立製作所｜2WEEKS職場体験インター
- ン Bコース 2期(募集職種にセキュリティ・社内ITセキュ
- リティ)
-DESCRIPTION:2期は11/24〜12/3受付(Bコースのみ)。1期は終了\n
- 募集ページ: https://www.hitachi.co.jp/recruit/internship/2week/\n※
- 日程は変わることがあります。応募前に必ず公式サイ
- ト・マイページで確認してください。\nセキュリティ職
-  28卒 募集レーダー: https://cattaxevasion.github.io/security-syukat
- su/
-URL:https://www.hitachi.co.jp/recruit/internship/2week/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【受付開始】日立製作所｜2WEEKS職場体験インタ
- ーン Bコース 2期(募集職種にセキュリティ・社内ITセキ
- ュリティ)
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:lycorp-0-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:【締切】LINEヤフー｜Security Engineering Expert(第2ター
@@ -427,7 +457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lycorp-1-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:【締切】LINEヤフー｜Security Engineering Expert(第3ター
@@ -454,7 +484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lycorp-1-op@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:【受付開始】LINEヤフー｜Security Engineering Expert(第3
@@ -474,35 +504,8 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mercari-0-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:【締切】メルカリ｜28卒対象 セキュリティエンジ
- ニア インターンシップ
-DESCRIPTION:11/30 23:59締切（12/31ではない）\n募集ページ: http
- s://apply.workable.com/mercari/j/34A6936C9F\n※日程は変わること
- があります。応募前に必ず公式サイト・マイページで
- 確認してください。\nセキュリティ職 28卒 募集レーダ
- ー: https://cattaxevasion.github.io/security-syukatsu/
-URL:https://apply.workable.com/mercari/j/34A6936C9F
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【締切】メルカリ｜28卒対象 セキュリティエン
- ジニア インターンシップ
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【締切】メルカリ｜28卒対象 セキュリティエン
- ジニア インターンシップ
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mercari-1-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:【締切】メルカリ｜28卒対象 セキュリティエンジ
@@ -529,7 +532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rakuten-mobile-0-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:【締切】楽天モバイル｜2028年新卒 セキュリティ
@@ -556,7 +559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aflac-0-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
+DTSTAMP:20261204T065258Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:【締切】アフラック生命保険｜Aflac 情報セキュリ
@@ -578,38 +581,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:【締切】アフラック生命保険｜Aflac 情報セキュ
  リティ 2daysインターンシップ
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yamaha-0-dl@security-syukatsu
-DTSTAMP:20261123T172136Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:【締切】ヤマハ｜一般インターンシップ(冬期) テ
- ーマ07-02「グローバルでのグループ従業員向け情報セキ
- ュリティ教育の改善」
-DESCRIPTION:11/25 9:00締切。ES・テーマ希望・適性検査・顔写
- 真\n募集ページ: https://www.yamaha.com/ja/recruitment/internship/app
- lication-information/\n※日程は変わることがあります。応募
- 前に必ず公式サイト・マイページで確認してください
- 。\nセキュリティ職 28卒 募集レーダー: https://cattaxevasion
- .github.io/security-syukatsu/
-URL:https://www.yamaha.com/ja/recruitment/internship/application-informatio
- n/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【締切】ヤマハ｜一般インターンシップ(冬期) 
- テーマ07-02「グローバルでのグループ従業員向け情報セ
- キュリティ教育の改善」
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【締切】ヤマハ｜一般インターンシップ(冬期) 
- テーマ07-02「グローバルでのグループ従業員向け情報セ
- キュリティ教育の改善」
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

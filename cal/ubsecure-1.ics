@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//security-syukatsu//radar//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ユービーセキュア 【1月限定】Vexによるセキュ
+ リティ診断業務を覗くオープン・カンパニー(1/21(木)オ
+ ンライン)
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:ubsecure-1-dl@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:【締切】ユービーセキュア｜【1月限定】Vexによる
+ セキュリティ診断業務を覗くオープン・カンパニー(1/21
+ (木)オンライン)
+DESCRIPTION:1/21(木)14:00〜16:00WEB開催。予約締切日は非掲載(
+ マイナビ2028で予約)\n募集ページ: https://job.mynavi.jp/28/pc/c
+ orpinfo/displaySeminar/index?optNo=pGEWdC&corpId=203995\n※日程は変
+ わることがあります。応募前に必ず公式サイト・マイ
+ ページで確認してください。\nセキュリティ職 28卒 募
+ 集レーダー: https://cattaxevasion.github.io/security-syukatsu/
+URL:https://job.mynavi.jp/28/pc/corpinfo/displaySeminar/index?optNo=pGEWdC&
+ corpId=203995
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】ユービーセキュア｜【1月限定】Vexに
+ よるセキュリティ診断業務を覗くオープン・カンパニ
+ ー(1/21(木)オンライン)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】ユービーセキュア｜【1月限定】Vexに
+ よるセキュリティ診断業務を覗くオープン・カンパニ
+ ー(1/21(木)オンライン)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//security-syukatsu//radar//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:デロイト トーマツ サイバー 職種別オンライ
+ ン会社説明会(コンサル/アナリスト/R&D)
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:deloitte-tohmatsu-cyber-3-dl@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:【締切】デロイト トーマツ サイバー｜職種別オ
+ ンライン会社説明会(コンサル/アナリスト/R&D)
+DESCRIPTION:外資就活の掲載期日。開催12/10・12/11・12/14\n募
+ 集ページ: https://gaishishukatsu.com/recruiting_info/view/15420\n※
+ 日程は変わることがあります。応募前に必ず公式サイ
+ ト・マイページで確認してください。\nセキュリティ職
+  28卒 募集レーダー: https://cattaxevasion.github.io/security-syukat
+ su/
+URL:https://gaishishukatsu.com/recruiting_info/view/15420
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】デロイト トーマツ サイバー｜職種別
+ オンライン会社説明会(コンサル/アナリスト/R&D)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】デロイト トーマツ サイバー｜職種別
+ オンライン会社説明会(コンサル/アナリスト/R&D)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

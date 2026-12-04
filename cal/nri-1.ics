@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//security-syukatsu//radar//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:野村総合研究所 総合職 セキュリティスペシャ
+ リスト
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:nri-1-dl@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:【締切】野村総合研究所｜総合職 セキュリティス
+ ペシャリスト
+DESCRIPTION:第1次エントリー期間。締切は最終日正午\n募集
+ ページ: https://working.nri.co.jp/recruit/2028/contents/recruiting/proc
+ ess.html\n※日程は変わることがあります。応募前に必ず
+ 公式サイト・マイページで確認してください。\nセキュ
+ リティ職 28卒 募集レーダー: https://cattaxevasion.github.io/sec
+ urity-syukatsu/
+URL:https://working.nri.co.jp/recruit/2028/contents/recruiting/process.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】野村総合研究所｜総合職 セキュリテ
+ ィスペシャリスト
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【締切】野村総合研究所｜総合職 セキュリテ
+ ィスペシャリスト
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nri-1-op@security-syukatsu
+DTSTAMP:20261204T065258Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:【受付開始】野村総合研究所｜総合職 セキュリテ
+ ィスペシャリスト
+DESCRIPTION:第1次エントリー期間。締切は最終日正午\n募集
+ ページ: https://working.nri.co.jp/recruit/2028/contents/recruiting/proc
+ ess.html\n※日程は変わることがあります。応募前に必ず
+ 公式サイト・マイページで確認してください。\nセキュ
+ リティ職 28卒 募集レーダー: https://cattaxevasion.github.io/sec
+ urity-syukatsu/
+URL:https://working.nri.co.jp/recruit/2028/contents/recruiting/process.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:【受付開始】野村総合研究所｜総合職 セキュ
+ リティスペシャリスト
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
